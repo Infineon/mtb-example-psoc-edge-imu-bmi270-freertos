@@ -59,7 +59,7 @@
 /*******************************************************************************
 * Macros
 *******************************************************************************/
-/* The timeout value in microsecond used to wait for core to be booted */
+/* The timeout value in microseconds used to wait for CM55 core to be booted */
 #define CM55_BOOT_WAIT_TIME_USEC            (10U)
 
 /* Enabling or disabling a MCWDT requires a wait time of upto 2 CLK_LF cycles
